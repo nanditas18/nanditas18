@@ -1,5 +1,5 @@
 # 💫 About Me:
-Learning by doing. Building with data.<br>A CSE-DS student exploring Data Structures, Machine Learning, and real-world projects.
+Learning by doing. <br>A CSE-DS student exploring Data Structures, Machine Learning, and real-world projects.
 
 
 ## 🌐 Socials:
