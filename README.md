@@ -25,7 +25,6 @@ I'm a curious developer who enjoys learning new technologies, solving problems, 
 - Backend Development
 - Data Science & Machine Learning
 - Problem Solving
-- UI/UX Design
 - Building creative projects
 
 ### Let's Connect!
