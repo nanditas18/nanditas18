@@ -30,5 +30,5 @@ I'm a curious developer who enjoys learning new technologies, solving problems, 
 ### Let's Connect!
 
 - LinkedIn: [Connect with me]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/nandita-singh-/))
-- Email: [YOUR_GMAIL_ADDRESS](mailto:nanditasingh1709@gmail.com)
+- Email: [nanditasingh1709@gmail.com](mailto:nanditasingh1709@gmail.com)
 
