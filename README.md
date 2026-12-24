@@ -1,21 +1,21 @@
-# Hi, I'm Nandita!
+# Hi, I'm Nandita! 👋
 
-**Computer Science & Engineering (Data Science) Student | Aspiring Backend Developer**
+**Computer Science & Engineering (Data Science) Student | Aspiring Python Backend Developer**
 
-I'm a curious developer who enjoys learning new technologies, solving problems, and building things with code.
+I'm a curious developer who enjoys exploring new technologies, solving problems, and turning ideas into practical projects. I love learning by building and continuously improving my skills.
 
 ### About Me
-- Currently pursuing B.Tech in Computer Science and Engineering (Data Science).
-- Exploring Python Backend Development with Django.
-- Interested in Data Science, Machine Learning and Software Development.
-- Practicing Data Structures & Algorithms.
-- Always excited to learn, experiment and build something new.
+- 🎓 Pursuing B.Tech in Computer Science and Engineering (Data Science).
+- 🐍 Exploring Python Backend Development with Django.
+- 💡 Interested in Data Science, Machine Learning, and Software Development.
+- 💻 Practicing Data Structures & Algorithms.
+- 🚀 Always excited to learn, experiment, and build something new.
 
 ### Tech Stack
 
 **Languages:** Python, Java, C
 
-**Backend:** Django, REST APIs (currently learning)
+**Backend:** Django, REST APIs (Learning)
 
 **Databases:** SQL
 
@@ -25,10 +25,8 @@ I'm a curious developer who enjoys learning new technologies, solving problems, 
 - Backend Development
 - Data Science & Machine Learning
 - Problem Solving
-- Building creative projects
+- Building Creative Projects
 
 ### Let's Connect!
 
-- LinkedIn: [Connect with me]([YOUR_LINKEDIN_URL](https://www.linkedin.com/in/nandita-singh-/))
-- Email: [nanditasingh1709@gmail.com](mailto:nanditasingh1709@gmail.com)
-
+- **LinkedIn:** [Connect with me](https://www.linkedin.com
